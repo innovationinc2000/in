@@ -1,4 +1,51 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Vehicle Diagnostic Content Author,Full-time,"B.E/B. Tech EE or ME, M.E/M. Tech EE or ME, Vehicle technology or comparable qualification (Engineer, Technician)",Associate,"hosur road bangalore, , India",Information Technology,2026-12-08,,"Diagnostic Authoring (incl. Remote diagnostics) – Test Procedures
+Development of vehicle diagnostics procedures (programming, configuration, adaptation)
+Enhancement/adaption of diagnostic procedures and concepts for vehicles
+Develop vehicle diagnostic procedures (programming, configuration, adaptation) for remote diagnostics
+Application of standard fault codes and linking in the diagnostic object structure, including fault code description files
+Test and validate diagnostic procedures/control unit functions (in collaboration with ETAS associates in Germany), e.g., via simulation
+Evaluate the test results and document and present the results
+Information research (in collaboration with ETAS associates in Germany), (e.g., installation locations, coordination with contact persons responsible for repair/removal procedures, functionality of vehicle components)
+ECU Flashing:
+Development of procedures for flashing, coding, and commissioning of control units, as well as for follow-up or Retrofitting Vehicle Functions in Aftersales.
+Continuous further development and improvement of programming processes and concepts for vehicles to meet future requirements.
+Component test of programming processes (in collaboration with ETAS associates in Germany), e.g., via simulation.
+Create vehicle simulation files.
+Check service data packages and logistics for correctness and/or flash-ability.
+Analysis and evaluation of the test results using traces and log files, as well as documentation and presentation of the results
+Information research and technical evaluation of the data provided from various interfaces
+General
+Documentation and presentation of results
+Status reporting
+Must Have Skills:-
+Strong knowledge of Gasoline, Diesel, Comfort & Safety systems. With detailed workflow & working of sensors & actuators involved in these systems.
+Familiarity with tools, equipment, and procedures related to removal & refit is important. This knowledge will allow you to create informative and instructional content.
+Diagnose electronic, mechanical, and electrical systems problems in Vehicle using different testers & tools.
+Diagnostic Trouble Code (DTC) identification and understanding the specific error code that has been generated.
+Conduct vehicle testing, including Individual component testing. Proficiency in using automotive testing and diagnostic equipment, such as OBD-II scanners, multimeters, and oscilloscopes.
+Understanding automotive electrical system wiring diagrams, wire color codes, connectors, and components and functionalities. Including understanding symbols & DIN standards.
+Maintain detailed document records of system tests, Removal & refit procedures, and results for reference and guidelines.
+Basic Programming Knowledge (ideally C)
+MS-office Applications.
+Effective communication and interpersonal skills in English for effective stakeholder management.
+Customer-focused attitude and desire to interface directly with customer.
+Good to have Skills:
+-
+Design & Creation of OTX diagnostic test sequences as per content authoring tool “GRADE-X guidelines.”
+Creation of Vehicle ODX data using content authoring tool like “DiagStudio ODX Editor.”
+Proficiency in German language.
+Good to have experience in Grade-X Standard Platform
+Good to have knowledge in Automotive Diagnostics Systems.
+Qualifications
+B.E/B. Tech EE or ME, M.E/M. Tech EE or ME, Vehicle technology or comparable qualification (Engineer, Technician)
+Additional information
+3 to 7 Yrs
+
+B.E/B. Tech EE or ME, M.E/M. Tech EE or ME, Vehicle technology or comparable qualification (Engineer, Technician)
+
+3-6 yrs",https://jobs.smartrecruiters.com/BoschGroup/744000165966813-vehicle-diagnostic-content-author?oga=true,,Bosch Group,,Computer Software,,,,,"Bosch Global Software Technologies Private Limited
+is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it’s the largest software development center of Bosch, outside Germany, indicating that it is the Technology Powerhouse of Bosch in India with a global footprint and presence in the US, Europe and the Asia Pacific region.",https://jobs.smartrecruiters.com/BoschGroup/744000165966813-vehicle-diagnostic-content-author,,
 Security Expert,Full-time,"Education: Bachelor's/ Master’s degree in Electronics, Computer Science, or a related field.",Associate,"bangalore, , India",Engineering,2026-12-08,,"Domain: ADAS (Radar, Video)
 Experience:
 12 to 14 years in embedded software development.
