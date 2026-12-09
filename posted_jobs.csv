@@ -1,4 +1,93 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Principal Software Engineer - Java,Full-time,"Bachelor's or Master's degree in Computer Science, Information Technology, Engineering, or related discipline.
+6-8 years of experience in enterprise Java application development.
+Strong Java programming skills and concept with database SQL queries and experience working with legacy systems and good to have knowledge of RMI, EJB’s.
+Hands-on expertise in Eclipse RCP application development.
+Strong experience with SWT, JFace, and plugin-based architecture.
+Experience working in Agile development environments.
+Strong analytical, debugging, and problem-solving skills.
+Excellent communication and collaboration skills.
+Nice to Have
+Experience with Java EE / Jakarta EE.
+Exposure to laboratory, scientific, healthcare, forensic, or regulated environments.
+Experience with cloud platforms such as Azure or AWS.
+Knowledge of automated testing and CI/CD best practices.",Mid-Senior Level,"Bengaluru, KA, India",Information Technology,2026-12-08,,"As a Java Developer, you will be responsible for the design, development, enhancement, and maintenance of enterprise desktop applications used across laboratory, scientific, and business operations. You will work closely with product owners, solution architects, QA engineers, and distributed development teams to deliver scalable, high-performance software solutions.
+This role combines hands-on development, application enhancement, troubleshooting, and technical collaboration within a complex enterprise environment. The position focuses on full lifecycle software delivery, including technical design, implementation, testing, deployment, and continuous improvement.
+Primary Responsibilities
+Design, develop, and maintain enterprise applications using Java and Eclipse RCP.
+Develop rich client applications leveraging SWT, JFace, and OSGi frameworks.
+Collaborate with architects and technical leads to implement scalable and maintainable solutions.
+Support modernization and enhancement of existing desktop platforms.
+Troubleshoot and resolve application issues across development, testing, and production environments.
+Participate in code reviews and contribute to development best practices.
+Collaborate with QA, DevOps, and Product teams to ensure successful product delivery.
+Contribute to technical documentation and knowledge-sharing activities.
+Specific Assignments
+Software Engineering & Application Development
+Develop and maintain desktop applications using:
+Java 8/11/17
+Eclipse RCP
+Implement new features and enhancements following business requirements.
+Build reusable libraries and framework components.
+Integrate applications with backend services, APIs, and databases.
+Support migration and modernization initiatives for existing applications.
+Architecture & Design
+Apply Object-Oriented Programming principles and software design patterns.
+Contribute to application design discussions and technical solution planning.
+Ensure adherence to coding standards, maintainability, and performance requirements.
+Support modular application architecture and plugin development.
+Database & Backend Engineering
+Develop and optimize backend integrations.
+Work with:
+PostgreSQL / SQL Server / Oracle
+JPA / Hibernate
+Design efficient data access and processing mechanisms.
+Ensure data integrity, reliability, and system performance.
+DevOps & CI/CD
+Work within Git-based development processes.
+Support CI/CD pipelines using Azure DevOps or Jenkins.
+Utilize Maven and Eclipse Tycho for build and dependency management.
+Participate in automated build, deployment, and release activities.
+Collaborate with DevOps teams on environment management and delivery automation.
+Quality & Reliability
+Develop unit and integration tests using JUnit and Mockito.
+Participate in defect analysis and resolution.
+Ensure high code quality through code reviews and testing best practices.
+Support performance tuning and application optimization.
+Work closely with QA teams to ensure release readiness.
+Collaboration & Delivery
+Participate in Agile/Scrum ceremonies.
+Collaborate with global stakeholders and distributed teams.
+Support onboarding, knowledge transfer, and technical mentoring activities.
+Contribute to continuous improvement initiatives across development practices.
+Skills Required
+Core Technical Skills
+Java (8/11/17)
+Eclipse RCP
+SWT
+Eclipse Plugin Development
+SQL
+
+Bachelor's or Master's degree in Computer Science, Information Technology, Engineering, or related discipline.
+6-8 years of experience in enterprise Java application development.
+Strong Java programming skills and concept with database SQL queries and experience working with legacy systems and good to have knowledge of RMI, EJB’s.
+Hands-on expertise in Eclipse RCP application development.
+Strong experience with SWT, JFace, and plugin-based architecture.
+Experience working in Agile development environments.
+Strong analytical, debugging, and problem-solving skills.
+Excellent communication and collaboration skills.
+Nice to Have
+Experience with Java EE / Jakarta EE.
+Exposure to laboratory, scientific, healthcare, forensic, or regulated environments.
+Experience with cloud platforms such as Azure or AWS.
+Knowledge of automated testing and CI/CD best practices.",https://jobs.smartrecruiters.com/Eurofins/744000165957980-principal-software-engineer-java?oga=true,,Eurofins,,Biotechnology,,,,,"Eurofins Scientific is an international life sciences company, providing a unique range of analytical testing services to clients across multiple industries, to make life and our environment safer, healthier and more sustainable. From the food you eat, to the water you drink, to the medicines you rely on, Eurofins laboratories work with the biggest companies in the world to ensure the products they supply are safe, their ingredients are authentic and labelling is accurate.
+The Eurofins network of companies believes that it is a global leader in food, environment, pharmaceutical and cosmetic product testing and in discovery pharmacology, forensics, advanced material sciences and AgroScience contract research services. It is also one of the market leaders in certain testing and laboratory services for genomics, and in the support of clinical studies, as well as in biopharma contract development and manufacturing. It also has a rapidly developing presence in highly specialised and molecular clinical diagnostic testing and in-vitro diagnostic products.
+In over 37 years, Eurofins has grown from one laboratory in Nantes, France to over 65,000 staff across a decentralised and entrepreneurial network of more than 950 laboratories in over 1,000 companies across 59 countries. Eurofins companies offer a portfolio of over 200,000 analytical methods to evaluate the safety, identity, composition, authenticity, origin, traceability and purity of biological substances and products.
+In 2024, Eurofins generated total revenues of EUR 6.95 billion; and has been among the best performing stocks in Europe over the past 20 years.
+Company URL:
+Eurofins IT Delivery Center India - Eurofins Scientific
+Eurofins - We are Testing for Life
+Eurofins - IT division in enabling the business",https://jobs.smartrecruiters.com/Eurofins/744000165957980-principal-software-engineer-java,,
 Senior Analyst - Residue,Full-time,"Bachelor's or Master's degree in Chemistry, Analytical Chemistry, Food Technology, Biotechnology, or a related scientific discipline.",Executive,"Gurugram, HR, India",Quality Assurance,2026-12-08,,"The Senior Analyst will be responsible for the analysis of pesticide residues in food and feed samples using advanced analytical instruments such as
 LC-MS/MS and GC-MS/MS.
 The role includes instrument operation, maintenance, calibration, preparation of standards, documentation, and ensuring compliance with laboratory quality management systems.
