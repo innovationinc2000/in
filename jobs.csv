@@ -337,3 +337,59 @@ Additional information can be accessed at
 Company
 &
 Jobs and Career",https://jobs.smartrecruiters.com/BoschGroup/744000166423489-in-bosch-rexroth-india-executive-assistant-manager-manufacturing-operations-engineering,,
+Principal Software Engineer (MSMQ and .Net),Full-time,"Bachelor's degree in Computer Science, Information Systems, Software Engineering, Data Engineering, or a related discipline.",Mid-Senior Level,"Bengaluru, KA, India",Information Technology,2026-12-10,,"Job Title:
+Principal Software Engineer
+Work Location:
+Bangalore
+Shift timings:
+8.00am to 5.00pm OR 12.00pm to 9.00pm IST
+Work mode:
+Hybrid - 3 Days office
+Position Summary
+We are seeking a Senior Enterprise Solutions Messaging & Azure Service Bus SME to design, implement, and support reliable messaging solutions across enterprise applications.
+This is a hands-on technical role responsible for designing message contracts, messaging patterns, and resilient application integrations. The SME will work closely with SOA/Solution Architects and application development teams to ensure messages are exchanged reliably, securely, and efficiently across cloud, on-premises, and legacy applications.
+Strong experience with Azure Service Bus is preferred. Candidates with deep MSMQ or comparable enterprise messaging experience and strong messaging fundamentals will also be considered.
+Key Responsibilities
+Design and implement enterprise messaging solutions using Azure Service Bus queues, topics, subscriptions, sessions, filters, and dead-letter queues.
+Partner with SOA Architects and developers to define message contracts, schemas, metadata, correlation IDs, versioning, and integration patterns.
+Design solutions for reliable asynchronous communication, including publish/subscribe, point-to-point, competing consumers, and event-driven processing.
+Establish patterns for retries, idempotency, duplicate handling, message ordering, dead-letter processing, and message replay.
+Develop and review application code for message producers, consumers, handlers, serialization, and exception handling.
+Troubleshoot production messaging issues, failed messages, queue backlogs, and application integration failures.
+Implement monitoring, logging, alerting, and end-to-end transaction tracing.
+Define and maintain enterprise messaging standards, development patterns, and operational procedures.
+Support modernization of legacy messaging solutions, including MSMQ-to-Azure Service Bus migrations.
+Required Qualifications
+7+ years of software engineering, integration, middleware, or distributed-systems experience.
+3+ years of hands-on experience with enterprise messaging technologies.
+Strong hands-on knowledge of Azure Service Bus preferred; significant MSMQ experience is acceptable.
+Strong understanding of:
+Asynchronous messaging and distributed systems
+Message queues and publish/subscribe
+Message contract and schema design
+Retry and failure-recovery patterns
+Idempotency and duplicate processing
+Message ordering and correlation
+Dead-letter queues and message replay
+Hands-on development experience with C/.NET or similar enterprise development technologies.
+Experience with JSON/XML, REST APIs, SOA, and application integration.
+Proven ability to diagnose and resolve messaging issues in production environments.
+Preferred Experience
+Experience with several of the following is highly desirable:
+Azure Service Bus
+Azure Functions
+Azure API Management
+Azure Monitor / Application Insights / Log Analytics
+Microsoft Entra ID and Managed Identity
+Azure DevOps and CI/CD
+C/ .NET
+MSMQ
+SQL Server
+REST APIs
+Experience with RabbitMQ, IBM MQ, Apache Kafka, ActiveMQ, or Solace is beneficial.
+
+Bachelor's degree in Computer Science, Information Systems, Software Engineering, Data Engineering, or a related discipline.",https://jobs.smartrecruiters.com/Eurofins/744000166420749-principal-software-engineer-msmq-and-net-?oga=true,,Eurofins,,Biotechnology,,,,,"Eurofins Scientific
+is an international life sciences company, providing a unique range of analytical testing services to clients across multiple industries, to make life and our environment safer, healthier and more sustainable. From the food you eat, to the water you drink, to the medicines you rely on, Eurofins laboratories work with the biggest companies in the world to ensure the products they supply are safe, their ingredients are authentic and labelling is accurate.
+The Eurofins network of companies believes that it is a global leader in food, environment, pharmaceutical and cosmetic product testing and in discovery pharmacology, forensics, advanced material sciences and AgroScience contract research services. It is also one of the market leaders in certain testing and laboratory services for genomics, and in the support of clinical studies, as well as in biopharma contract development and manufacturing. It also has a rapidly developing presence in highly specialised and molecular clinical diagnostic testing and in-vitro diagnostic products.
+In over 37 years, Eurofins has grown from one laboratory in Nantes, France to over 65,000 staff across a decentralised and entrepreneurial network of more than 950 laboratories in over 1,000 companies across 59 countries. Eurofins companies offer a portfolio of over 200,000 analytical methods to evaluate the safety, identity, composition, authenticity, origin, traceability and purity of biological substances and products.
+In 2024, Eurofins generated total revenues of EUR 6.95 billion; and has been among the best performing stocks in Europe over the past 20 years.",https://jobs.smartrecruiters.com/Eurofins/744000166420749-principal-software-engineer-msmq-and-net-,,
