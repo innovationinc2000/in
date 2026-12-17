@@ -1,1 +1,22 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Senior EMC Design Engineer (MS/ENX),Full-time,Bachelors /Matsers degree E&C/EE/RF and microwave,Mid-Senior Level,"coimbatore, , India",Engineering,2026-12-17,,"Role Summary
+We are looking for an experienced engineer to lead the design, review, and validation of automotive electronic systems with a strong focus on EMC/EMI compliance, high-speed interfaces, and in-vehicle communication protocols.
+This role involves circuit design reviews, EMC strategy and investigation, lab measurements (VNA/NWA), and system-level validation for infotainment and data communication links such as CAN, FlexRay, Ethernet, DDR, and SerDes.
+You will work closely with cross-functional teams to deliver robust, compliant designs on schedule
+Key Responsibilities
+EMC Design & Validation
+Define EMC strategy from concept to SOP, including schematic/layout guidelines, filtering, grounding, shielding, partitioning, and return path control.
+Plan and execute EMC testing (pre-compliance & compliance), analyze failures, perform root-cause investigations, and implement corrective actions.
+Circuit Review & System Design
+Conduct detailed circuit reviews for power integrity, signal integrity, and EMC risks for automotive and non-automotive products.
+Design and validate processor-based systems and high-speed interfaces (DDR, Ethernet, SerDes) with layout constraints and SI/PI considerations.
+Apply layout guidelines for automotive communication protocols (CAN, FlexRay, Automotive Ethernet: 1000BASE-T1, 2.5GBASE-T1).
+Apply layout guidelines for infotainment/audio features (FM radio, AUX out, Bluetooth audio, DSP), including audio chain design, noise mitigation, and codec/BT profile validation.
+Ensure compliance with relevant automotive standards and OEM requirements.
+InstrumentationHands-on experience with EMC instruments such as Network Analyzer (NWA/VNA), Spectrum Analyzer, EMI Receiver, Oscilloscope, and related test equipment.
+Test PlanningPrepare and review detailed test plans for EMC validation, functional testing, and compliance verification.
+
+Bachelors /Matsers degree E&C/EE/RF and microwave
+
+8 to 10 years",https://jobs.smartrecruiters.com/BoschGroup/744000167607560-senior-emc-design-engineer-ms-enx-?oga=true,,Bosch Group,,Computer Software,,,,,"Bosch Global Software Technologies Private Limited
+is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it’s the largest software development center of Bosch, outside Germany, indicating that it is the Technology Powerhouse of Bosch in India with a global footprint and presence in the US, Europe and the Asia Pacific region.",https://jobs.smartrecruiters.com/BoschGroup/744000167607560-senior-emc-design-engineer-ms-enx-,,
