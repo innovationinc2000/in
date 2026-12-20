@@ -1,4 +1,9 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Transaction Certificate Executive,Full-time,,,"Faridabad, Haryana, India",Biotechnology,2026-12-17,2027-03-20,"Company Description Eurofins Assurance India Pvt Ltd is a leadingcertification bodyproviding Audit & Certification, Inspections, and other services covering the broad spectrum of sustainable supply chain. Eurofins will help the customers tomitigate risksin theirsupply chainand to ensure the benchmarking performance with operations, processes, systems, people or capabilities. Whether you are in Food, Cosmetics, Consumer products or Health care sector, our global auditor and technical expert network will help to mitigate/eliminate your risks against supply chain and distribution flows: Regulatory and Industrial standards. We haveaccreditationsfor a number of different industry standards/memberships to ensure we service the entire supply chain. Job Description TC application review Preparation of draft manual transaction certificate Issuing TC or rejecting TCClient Coordination related to the TC application. Compile the GMO related data for GOTS and TE using applicable templates. Compile the monthly TC data for TE. Qualifications Any graduate can apply.",https://www.eurofins.com,https://lu.linkedin.com/company/eurofins,Eurofins,https://cdnmediaassets.eurofins.com/eurofins-corporate/media/2vejndxx/eurofins-logo.png,Biotechnology,,Société cotée en bourse,https://www.eurofins.com,,"Since 1987, Eurofins has grown from one laboratory in Nantes, France to over 65,000 staff across a network of independent companies in 57 countries, operating over 950 laboratories. 
+
+Performing over 450 million tests every year, Eurofins offers a portfolio of over 200,000 analytical methods to evaluate the safety, identity, composition, authenticity, origin, traceability and purity of biological substances and products, as well as providing innovative clinical diagnostic testing services, as one of the leading global emerging players in specialised clinical diagnostics testing. 
+
+Ever since its IPO on the French stock exchange in 1997, Eurofins has been one of the fastest growing listed European companies.",https://in.linkedin.com/jobs/view/transaction-certificate-executive-at-eurofins-4503480299,2027-03-20,
 Billing Engineer,Full-time,Master's Degree,1 - 2 Years,"Jodhpur, Rajasthan, India",Solar Electric Power Generation,2026-12-14,2027-03-20,"Company Description Excel Infrapower Pvt. Ltd. delivers Solar EPC and infrastructure projects across India with a strong focus on quality execution and project reliability. The company is committed to integrity in all operations and partnerships, promoting transparent processes and long-term relationships. Its work is grounded in sustainable development, supporting clean energy adoption and resilient infrastructure. Team members contribute to projects that have a direct impact on India’s renewable energy landscape and community development. Excel Infrapower offers opportunities to grow in a technically driven, mission-oriented environment. We are looking for an experienced Billing Engineer with hands-on experience in substation and solar EPC projects. Location: Jodhpur, Rajasthan Experience: Minimum 2 years Employment Type: Full-time Key Responsibilities.
 • Prepare and verify client RA bills, sub-contractor bills, and vendor bills
 • Measure and certify quantities for civil, electrical, and mechanical works
@@ -7582,66 +7587,3 @@ is an international life sciences company, providing a unique range of analytica
 The Eurofins network of companies believes that it is a global leader in food, environment, pharmaceutical and cosmetic product testing and in discovery pharmacology, forensics, advanced material sciences and AgroScience contract research services. It is also one of the market leaders in certain testing and laboratory services for genomics, and in the support of clinical studies, as well as in biopharma contract development and manufacturing. It also has a rapidly developing presence in highly specialised and molecular clinical diagnostic testing and in-vitro diagnostic products.
 In over 37 years, Eurofins has grown from one laboratory in Nantes, France to over 65,000 staff across a decentralised and entrepreneurial network of more than 950 laboratories in over 1,000 companies across 59 countries. Eurofins companies offer a portfolio of over 200,000 analytical methods to evaluate the safety, identity, composition, authenticity, origin, traceability and purity of biological substances and products.
 In 2024, Eurofins generated total revenues of EUR 6.95 billion; and has been among the best performing stocks in Europe over the past 20 years.",https://jobs.smartrecruiters.com/Eurofins/744000167498851-devops-lead-azure-terraform-,,
-Lead DevOps Engineer (Azure+Terraform),Full-time,,Mid-Senior Level,"Bengaluru, KA, India",Information Technology,2026-12-16,,"About Eurofins IT Solutions India
-Eurofins IT Solutions India, EITSI is a fully owned subsidiary of Eurofins and functions as a Global Software Delivery Center exclusively catering to Eurofins Global IT business needs. The code we ship out of EITSI impacts the global network of Eurofins labs and services.
-The primary focus at EITSI is to develop the next generation LIMS (Lab Information Management system), Customer portals, e-commerce solutions, ERP/CRM system, Mobile Apps & other B2B platforms for various Eurofins Laboratories worldwide.
-For more details, please visit www.eurofins.com.
-DevOps – Technical Lead
-Eurofins IT Solutions, Bengaluru, Karnataka, India
-With facilities in Europe, the United States and Asia, Eurofins Genomics is an internationally leading provider of DNA sequencing services, genotyping services, DNA synthesis products and bioinformatics services for pharma, diagnostics, food, agriculture, biotechnological and research markets.
-Genomics business is enabled by global engineering teams working on next-generation applications and Laboratory information management systems (LIMS). As a DevOps – Technical Lead, you will leverage your strong technical and operational expertise to design, build, and govern scalable DevOps platforms and cloud infrastructure. The platforms you enable are mission-critical and directly support laboratory operations, customer-facing applications, and global business workflows.
-Working closely with architects, developers, SREs, cloud engineers, and security teams, you will deliver highly reliable, secure, and automated deployment platforms. You will be empowered to influence technical decisions, drive DevOps standards, and navigate the complex Eurofins global technology landscape. We are looking for a hands-on technical leader who upholds a high-performance engineering culture and serves as a mentor and role model for DevOps engineers and application teams.
-This role reports to the Lead Architect
-Primary Responsibilities:
-In this role as DevOps – Technical Lead, you will be responsible for designing, implementing, and operating enterprise-grade DevOps and cloud platforms across Azure. You will own CI/CD pipelines, release governance, environment automation, and operational excellence, while working with globally distributed teams including developers, QA, security, SRE, and infrastructure teams.
-You will play a key role in standardizing DevOps practices, enabling application modernization, and ensuring production readiness for business-critical systems.
-Specific Assignments:
-Lead the design, implementation, and governance of CI/CD pipelines using Azure DevOps across multiple applications and environments.
-Define and enforce DevOps standards for source control, branching strategies, artifact management, and release promotions.
-Drive Infrastructure as Code (IaC) adoption using Terraform for consistent and compliant environment provisioning.
-Own release management, deployment planning, and zero-downtime deployment strategies (Blue Green, rolling deployments).
-Automate environment setup, scaling, and teardown, including scripting for daily operational activities.
-Manage and maintain performance and non-production environments to support performance, soak, and resilience testing.
-Collaborate closely with Group Infrastructure and Security teams to ensure platform setup meets program, compliance, and governance requirements.
-Monitor platform health, deployment success, availability, and performance KPIs, and take corrective actions proactively.
-Provide hands-on technical guidance, design reviews, and mentoring to DevOps engineers and development teams.
-Support modernization programs, including migration of legacy .NET applications to modern cloud-native architectures.
-Document DevOps frameworks, pipeline templates, operational runbooks, and best practices.
-Skills required:
-Strong hands-on experience with Azure DevOps, CI/CD pipeline design, and release orchestration.
-Proven expertise in Azure Cloud services, including App Services, AKS, Azure Functions, Application Gateway, APIM, Azure Firewall, and Storage.
-Solid experience with Infrastructure as Code (Terraform).
-Strong understanding of source control management, branching strategies, and artifact repositories (NuGet).
-Experience with containerization and orchestration using Docker and Kubernetes (AKS).
-Strong scripting skills using PowerShell and/or Python for automation.
-Experience managing multi-region and multi-subscription Azure environments.
-Ability to work effectively with global stakeholders across geographies.
-Preferred Qualifications:
-Bachelor’s or Master’s degree in Engineering, Computer Science, or equivalent.
-Minimum 10–14 years of IT experience, with at least 7 years in DevOps / Platform Engineering roles.
-Experience supporting regulated or enterprise-scale platforms.
-Exposure to performance engineering, security hardening, and operational excellence frameworks.
-Experience working with globally distributed teams, especially US and Europe.
-Tech Stack:
-CI/CD & DevOps: Azure DevOps (Pipelines, Repos, Artifacts)
-Cloud Platform: Azure (App Services, AKS, Azure Functions, Application Gateway, APIM, Azure Firewall, Storage, etc)
-Languages & Scripting: PowerShell, Python
-Application Stack: Angular 12+, React, .NET Core, Java / Spring Boot, .NET Framework, ASP.NET MVC/WebForms, WCF
-Databases: SQL Server, MongoDB
-Infrastructure as Code: Bicep, Terraform
-Tools: Azure Monitor, Application Insights, Security and Compliance tools
-
-Personal Skills:
-Customer-service oriented with a problem-solving attitude;
-Strong attention to detail and accuracy is essential;
-Entrepreneurial thinking and flexibility to change;
-Very good English communication skills (concise writing and orally convincing);
-Structured and clear writing skills;
-Proven ability to solve complex business problems using analytical reasoning;
-Demonstrated positive attitude, self-motivated, team player.
-PERFORMANCE APPRAISAL CRITERIA
-: Eurofins has a strong focus on Performance Management system. This includes quarterly calibrations, half-yearly reviews and annual reviews. The KPIs shall be set and may vary slightly between projects. These will be clearly communicated, documented during the first 30 days of your joining.",https://jobs.smartrecruiters.com/Eurofins/744000167500329-lead-devops-engineer-azure-terraform-?oga=true,,Eurofins,,Biotechnology,,,,,"Eurofins Scientific
-is an international life sciences company, providing a unique range of analytical testing services to clients across multiple industries, to make life and our environment safer, healthier and more sustainable. From the food you eat, to the water you drink, to the medicines you rely on, Eurofins laboratories work with the biggest companies in the world to ensure the products they supply are safe, their ingredients are authentic and labelling is accurate.
-The Eurofins network of companies believes that it is a global leader in food, environment, pharmaceutical and cosmetic product testing and in discovery pharmacology, forensics, advanced material sciences and AgroScience contract research services. It is also one of the market leaders in certain testing and laboratory services for genomics, and in the support of clinical studies, as well as in biopharma contract development and manufacturing. It also has a rapidly developing presence in highly specialised and molecular clinical diagnostic testing and in-vitro diagnostic products.
-In over 37 years, Eurofins has grown from one laboratory in Nantes, France to over 65,000 staff across a decentralised and entrepreneurial network of more than 950 laboratories in over 1,000 companies across 59 countries. Eurofins companies offer a portfolio of over 200,000 analytical methods to evaluate the safety, identity, composition, authenticity, origin, traceability and purity of biological substances and products.
-In 2024, Eurofins generated total revenues of EUR 6.95 billion; and has been among the best performing stocks in Europe over the past 20 years.",https://jobs.smartrecruiters.com/Eurofins/744000167500329-lead-devops-engineer-azure-terraform-,,
