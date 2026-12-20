@@ -69257,3 +69257,107 @@ is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading glob
 Graduation
 
 8+",employer_application_page,,"Customer Engineering for powertrain for 2WP , for Handling 2Wheeler dynamic market for customer interface Graduation 8+"
+88c7ad42dff3174e,posted,2026-12-20T23:37:38.157539,32612,https://india.mimusjobs.com/job/senior-thermal-simulation-engineer-13caaebdddb2f356/,Senior Thermal Simulation Engineer,Full Time,"Educational qualification: B.E/B.Tech
+Experience : 5+ years
+Mandatory/requires Skills :
+· Minimum 5 years of relevant professional experience in automotive engineering, thermal simulation or related thermal-fluid system development.
+· Substantial hands-on GT-SUITE experience building, calibrating and validating system-level 1D thermal-fluid models.
+· Working familiarity with GEM3D or equivalent CAD-to-1D geometry preprocessing.
+· Strong fundamentals in heat transfer, fluid mechanics, pressure losses, heat exchanger behavior, pump/fan characteristics and HVAC principles.
+· Experience with vehicle cooling, underhood thermal systems, HVAC or related automotive thermal applications, including component maps and realistic operating conditions.
+· Demonstrated test correlation, measured-data processing, discrepancy investigation and model limitation assessment.
+· Degree in Mechanical, Thermal, Automotive Engineering or a related engineering discipline.
+Preferred Skills :
+Preferred Skills
+· Dymola/Modelica for chiller, HVAC or refrigeration system modeling.
+· MATLAB/Simulink and Functional Mock-up Unit (FMU) exchange or co-simulation.
+· Python or VBA for data processing, batch studies, reporting and regression checks.
+· SysML, Enterprise Architect or DOORS for requirements and validation traceability.
+· Commercial vehicle thermal management and battery cooling experience; a relevant master’s degree is advantageous.
+Expected Deliverables
+· Model package: Versioned GT-SUITE models, input data, boundary conditions, assumptions and run instructions.
+· Validation report: Test-to-model plots, deviations against agreed criteria, unresolved gaps and limits of use.
+· Design study summary: Comparison of alternatives, key sensitivities, recommended next steps and additional test needs.",Associate,"bangalore, , India",Engineering,2026-12-20,,"Roles & Responsibilities :
+1. Thermal system modeling
+· Develop and maintain GT-SUITE models of cooling circuits, coolant distribution, heat exchangers, pumps, valves and air-side networks.
+· Use GEM3D or equivalent preprocessing to simplify 3D CAD fluid passages into 1D components; document geometry assumptions, component data and boundary conditions.
+· Select suitable model fidelity and configure representative steady-state and transient operating cases.
+2. Calibration, validation and test correlation
+· Collaborate with test engineers to define operating points, instrumentation, measurements and acceptance criteria.
+· Check test-data quality, align signals and operating conditions, and retain independent validation cases where data permits.
+· Compare predicted and measured temperatures, flow rates and pressure drops; investigate input, component-map, assumption and instrumentation issues before tuning parameters.
+· Document deviations, unresolved discrepancies, uncertainty and the validated operating range.
+3. Thermal performance and design evaluation
+· Assess ambient conditions, vehicle loads and operating modes through steady-state and transient studies.
+· Quantify the effects of radiator, oil-cooler and filter restrictions, coolant flow distribution and heat exchanger performance.
+· Evaluate battery cooling and cabin HVAC/refrigeration scenarios where relevant; conduct sensitivity studies and compare alternatives.
+· Identify thermal risks and recommend practical design changes or additional tests.
+4. Technical ownership and model governance
+· Lead assigned simulation work from problem definition through validation, design review and delivery.
+· Present assumptions, trade-offs, model limitations and evidence-based recommendations to cross-functional stakeholders.
+· Maintain versioned models, inputs, run configurations, test references and change records; use baseline regression checks before sharing updates.
+Provide technical guidance and peer review support to junior engineers as needed
+
+Educational qualification: B.E/B.Tech
+Experience : 5+ years
+Mandatory/requires Skills :
+· Minimum 5 years of relevant professional experience in automotive engineering, thermal simulation or related thermal-fluid system development.
+· Substantial hands-on GT-SUITE experience building, calibrating and validating system-level 1D thermal-fluid models.
+· Working familiarity with GEM3D or equivalent CAD-to-1D geometry preprocessing.
+· Strong fundamentals in heat transfer, fluid mechanics, pressure losses, heat exchanger behavior, pump/fan characteristics and HVAC principles.
+· Experience with vehicle cooling, underhood thermal systems, HVAC or related automotive thermal applications, including component maps and realistic operating conditions.
+· Demonstrated test correlation, measured-data processing, discrepancy investigation and model limitation assessment.
+· Degree in Mechanical, Thermal, Automotive Engineering or a related engineering discipline.
+Preferred Skills :
+Preferred Skills
+· Dymola/Modelica for chiller, HVAC or refrigeration system modeling.
+· MATLAB/Simulink and Functional Mock-up Unit (FMU) exchange or co-simulation.
+· Python or VBA for data processing, batch studies, reporting and regression checks.
+· SysML, Enterprise Architect or DOORS for requirements and validation traceability.
+· Commercial vehicle thermal management and battery cooling experience; a relevant master’s degree is advantageous.
+Expected Deliverables
+· Model package: Versioned GT-SUITE models, input data, boundary conditions, assumptions and run instructions.
+· Validation report: Test-to-model plots, deviations against agreed criteria, unresolved gaps and limits of use.
+· Design study summary: Comparison of alternatives, key sensitivities, recommended next steps and additional test needs.",https://jobs.smartrecruiters.com/BoschGroup/744000168044698-senior-thermal-simulation-engineer?oga=true,,Bosch Group,,Computer Software,,,,,"Bosch Global Software Technologies Private Limited
+is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it’s the largest software development center of Bosch, outside Germany, indicating that it is the Technology Powerhouse of Bosch in India with a global footprint and presence in the US, Europe and the Asia Pacific region.",https://jobs.smartrecruiters.com/BoschGroup/744000168044698-senior-thermal-simulation-engineer,,,Senior Thermal Simulation Engineer,"Roles & Responsibilities :
+1. Thermal system modeling
+· Develop and maintain GT-SUITE models of cooling circuits, coolant distribution, heat exchangers, pumps, valves and air-side networks.
+· Use GEM3D or equivalent preprocessing to simplify 3D CAD fluid passages into 1D components; document geometry assumptions, component data and boundary conditions.
+· Select suitable model fidelity and configure representative steady-state and transient operating cases.
+2. Calibration, validation and test correlation
+· Collaborate with test engineers to define operating points, instrumentation, measurements and acceptance criteria.
+· Check test-data quality, align signals and operating conditions, and retain independent validation cases where data permits.
+· Compare predicted and measured temperatures, flow rates and pressure drops; investigate input, component-map, assumption and instrumentation issues before tuning parameters.
+· Document deviations, unresolved discrepancies, uncertainty and the validated operating range.
+3. Thermal performance and design evaluation
+· Assess ambient conditions, vehicle loads and operating modes through steady-state and transient studies.
+· Quantify the effects of radiator, oil-cooler and filter restrictions, coolant flow distribution and heat exchanger performance.
+· Evaluate battery cooling and cabin HVAC/refrigeration scenarios where relevant; conduct sensitivity studies and compare alternatives.
+· Identify thermal risks and recommend practical design changes or additional tests.
+4. Technical ownership and model governance
+· Lead assigned simulation work from problem definition through validation, design review and delivery.
+· Present assumptions, trade-offs, model limitations and evidence-based recommendations to cross-functional stakeholders.
+· Maintain versioned models, inputs, run configurations, test references and change records; use baseline regression checks before sharing updates.
+Provide technical guidance and peer review support to junior engineers as needed
+
+Educational qualification: B.E/B.Tech
+Experience : 5+ years
+Mandatory/requires Skills :
+· Minimum 5 years of relevant professional experience in automotive engineering, thermal simulation or related thermal-fluid system development.
+· Substantial hands-on GT-SUITE experience building, calibrating and validating system-level 1D thermal-fluid models.
+· Working familiarity with GEM3D or equivalent CAD-to-1D geometry preprocessing.
+· Strong fundamentals in heat transfer, fluid mechanics, pressure losses, heat exchanger behavior, pump/fan characteristics and HVAC principles.
+· Experience with vehicle cooling, underhood thermal systems, HVAC or related automotive thermal applications, including component maps and realistic operating conditions.
+· Demonstrated test correlation, measured-data processing, discrepancy investigation and model limitation assessment.
+· Degree in Mechanical, Thermal, Automotive Engineering or a related engineering discipline.
+Preferred Skills :
+Preferred Skills
+· Dymola/Modelica for chiller, HVAC or refrigeration system modeling.
+· MATLAB/Simulink and Functional Mock-up Unit (FMU) exchange or co-simulation.
+· Python or VBA for data processing, batch studies, reporting and regression checks.
+· SysML, Enterprise Architect or DOORS for requirements and validation traceability.
+· Commercial vehicle thermal management and battery cooling experience; a relevant master’s degree is advantageous.
+Expected Deliverables
+· Model package: Versioned GT-SUITE models, input data, boundary conditions, assumptions and run instructions.
+· Validation report: Test-to-model plots, deviations against agreed criteria, unresolved gaps and limits of use.
+· Design study summary: Comparison of alternatives, key sensitivities, recommended next steps and additional test needs.",employer_application_page,,"Roles & Responsibilities : 1. Thermal system modeling · Develop and maintain GT-SUITE models of cooling circuits, coolant distribution, heat exchangers, pumps, valves and air-side networks. · Use GEM3D or equivalent…"
