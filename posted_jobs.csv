@@ -1,4 +1,41 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+SW_TypeScript_NodeJS_Developer_ECT,Full-time,B.E or B.Tech from a reputed college or university,Associate,"bangalore, , India",Engineering,2026-12-21,,"We are looking for a Tool Developer to design and build developer productivity tools and language tooling using TypeScript/NodeJS and Python, with a strong focus on VS Code extension development and DSL (Domain-Specific Language) engineering.
+Experience with the Langium framework is optional.
+You will work closely with product teams, architects, and domain experts to create robust tooling, editors, validations, and integrations that improve developer workflows and enable structured modeling using DSLs.
+Tasks / Responsibilities:
+1) VS Code Tooling & Extension Development·
+Develop and maintain VS Code extensions using TypeScript and NodeJS·
+Implement editor capabilities such as:o Syntax highlighting, code completion, hover, go-to-definition, rename, formatting Diagnostics, quick fixes, and problem matchers·
+Package, version, and publish extensions (internal marketplace / VSIX distribution)·
+Improve usability through UI/UX enhancements (commands, views, status bar, webviews)
+2) DSL Engineering (Langium experience optional)·
+Design and evolve Domain-Specific Languages (DSLs) using frameworks such as Langium·
+Define grammars, AST models, and language services (parser, linker, validator, serializer)· Implement semantic validation rules and actionable error messages·
+Generate artifacts from DSL models (e.g., configs, documentation, code stubs, JSON/YAML outputs)
+3) Toolchain Integration & Automation·
+Integrate DSL tooling into CI/CD pipelines (linting, validation, model checks)·
+Build CLI utilities and Python automation scripts around DSL compilation/validation·
+Collaborate with teams to integrate tooling into existing developer workflows and repositories
+4) Quality, Maintenance & Collaboration·
+Write unit/integration tests for language services and VS Code extensions·
+Maintain high code quality via reviews, static analysis, and coding standards·
+Produce developer documentation, quick-start guides, and examples for end users
+Qualifications
+Required - 3–5 years of experience in software development with a focus on developer tooling, IDE plugins, or language engineering
+Strong proficiency in TypeScript and Node.js for extension and tooling development
+Hands-on experience developing VS Code extensions (commands, providers, webviews, Tree Views)Understanding of Language Server Protocol (LSP) and Debug Adapter Protocol (DAP)Experience with Python for scripting, automation, and toolchain integration
+Working experience with Jenkins for CI/CD pipeline design and maintenance
+Familiarity with Electron framework for desktop application developmentSolid understanding of software development lifecycle and agile methodologies
+Self-motivated, capable of working independently, and eager to continuously learn new technologies
+Good to HavePractical knowledge of Langium or similar language workbenches (Xtext, MPS) for DSL development (optional)Experience with embedded software development workflows (build systems like CMake, cross-compilation toolchains)
+Knowledge of grammar engineering, AST manipulation, and code generation patterns
+Knowledge of semantic versioning, VSIX packaging, and VS Code Marketplace publishing
+Experience working in a distributed or cross-functional team environment
+
+B.E or B.Tech from a reputed college or university
+
+3- 5 Years",https://jobs.smartrecruiters.com/BoschGroup/744000168217989-sw-typescript-nodejs-developer-ect?oga=true,,Bosch Group,,Computer Software,,,,,"Bosch Global Software Technologies Private Limited
+is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it’s the largest software development center of Bosch, outside Germany, indicating that it is the Technology Powerhouse of Bosch in India with a global footprint and presence in the US, Europe and the Asia Pacific region.",https://jobs.smartrecruiters.com/BoschGroup/744000168217989-sw-typescript-nodejs-developer-ect,,
 Business_Development_Specialist_ECT3,Full-time,MBA from Tier 1 B-Schools,Associate,"bangalore, , India",Engineering,2026-12-21,,"As a Business development specialist at Bosch Global Software Technologies, you will shape and drive the account growth strategy for Home Comfort Group (HVAC domain) by aligning engineering and digital, data and AI services to the evolving needs of clients. You will play a pivotal role in identifying opportunities across product engineering, connected products, sustainability, and digital transformation, helping clients stay competitive in a rapidly changing industry
 Tasks / Responsibilities:
 Develop and execute account growth strategies, aligned to client product, market, and digital priorities across AME, APAC and EMEA regions
@@ -5346,4 +5383,3 @@ FORWARD DEPLOYED ENGINEER L4,Full-time,,3 - 5 Years,"Bengaluru, Karnataka, India
  -
  ₹4,500,000.00"
 AI INTEGRATION ENGINEER L3,Full-time,,3 - 5 Years,"Bengaluru, Karnataka, India",IT Services and IT Consulting,2026-12-15,2027-03-19,"Job description: Mandatory Skills: API Microservice Integration. Experience: 3-5 Years. Reinvent your world. We are building a modern Wipro. We are an end-to-end digital transformation partner with the boldest ambitions. To realize them, we need people inspired by reinvention. Of yourself, your career, and your skills. We want to see the constant evolution of our business and our industry. It has always been in our DNA - as the world around us changes, so do we. Join a business powered by purpose and a place that empowers you to design your own reinvention.",http://www.wipro.com,https://in.linkedin.com/company/wipro,Wipro,http://www.wipro.com/content/dam/wipro/social-icons/wipro_new_logo.svg,IT Services and IT Consulting,,Public Company,http://www.wipro.com,"Bangalore, Karnataka","Wipro Limited (NYSE: WIT, BSE: 507685, NSE: WIPRO) is a leading AI-powered technology services and consulting company focused on building innovative solutions that address clients’ most complex digital transformation needs. Leveraging our consulting-led approach and the Wipro Intelligence™ unified suite of AI-powered platforms, solutions and transformative offerings, we help clients realize their boldest ambitions to build intelligent and sustainable businesses. The Wipro Innovation Network – part of the Wipro Intelligence™ suite – underpins our commitment to client-centric co-innovation and co-creation by bringing together capabilities from the innovation labs and partner labs, academia, and global tech communities. With over 240,000 employees and business partners across 65 countries, we deliver on the promise of helping our customers, colleagues, and communities thrive in an ever-changing world. For additional information, visit us at www.wipro.com.",https://in.linkedin.com/jobs/view/ai-integration-engineer-l3-at-wipro-4502797759,2027-03-19,
-AI INTEGRATION ENGINEER L3,Full-time,,3 - 5 Years,"Bengaluru, Karnataka, India",IT Services and IT Consulting,2026-12-15,2027-03-19,"Job description: Mandatory Skills: API Microservice Integration. Experience: 3-5 Years. Reinvent your world. We are building a modern Wipro. We are an end-to-end digital transformation partner with the boldest ambitions. To realize them, we need people inspired by reinvention. Of yourself, your career, and your skills. We want to see the constant evolution of our business and our industry. It has always been in our DNA - as the world around us changes, so do we. Join a business powered by purpose and a place that empowers you to design your own reinvention.",http://www.wipro.com,https://in.linkedin.com/company/wipro,Wipro,http://www.wipro.com/content/dam/wipro/social-icons/wipro_new_logo.svg,IT Services and IT Consulting,,Public Company,http://www.wipro.com,"Bangalore, Karnataka","Wipro Limited (NYSE: WIT, BSE: 507685, NSE: WIPRO) is a leading AI-powered technology services and consulting company focused on building innovative solutions that address clients’ most complex digital transformation needs. Leveraging our consulting-led approach and the Wipro Intelligence™ unified suite of AI-powered platforms, solutions and transformative offerings, we help clients realize their boldest ambitions to build intelligent and sustainable businesses. The Wipro Innovation Network – part of the Wipro Intelligence™ suite – underpins our commitment to client-centric co-innovation and co-creation by bringing together capabilities from the innovation labs and partner labs, academia, and global tech communities. With over 240,000 employees and business partners across 65 countries, we deliver on the promise of helping our customers, colleagues, and communities thrive in an ever-changing world. For additional information, visit us at www.wipro.com.",https://in.linkedin.com/jobs/view/ai-integration-engineer-l3-at-wipro-4503013158,2027-03-19,
