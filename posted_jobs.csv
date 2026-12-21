@@ -1,4 +1,47 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Technical Program Manager (TPM)_107646,Full-time,Master's Degree,No Experience Required,"Coimbatore, Tamil Nadu, India",IT Services and IT Consulting,2026-10-08,2027-03-21,"Key Skills: LLM, Databricks, Delivery Management, Data Engineering, Technical Program Management, Project Management, Java, Rest API, Python, Dev Ops, Automation Roles and Responsibilities: Define program scope, roadmaps, milestones, delivery plans, and success measures across concurrent initiatives. Coordinate cross-functional engineering, data, and business teams to manage dependencies, resources, risks, and delivery schedules. Lead program execution for Databricks-based data engineering, processing, pipeline, and analytics initiatives. Coordinate development programs involving LLM integrations, AI agents, and AI-driven applications with engineering teams. Track progress, communicate delivery status, and escalate risks and decisions to relevant stakeholders. Skills Required: 6-10 years of relevant experience in technical program management, technical project management, or equivalent roles. Demonstrated experience in project management, delivery management, and technical program management for technology initiatives. Working knowledge of data engineering and Databricks-based data platforms and workflows. Experience coordinating LLM-related application development and technical integrations. Sound understanding of software delivery lifecycles, technical dependencies, and API-based systems. Good to Have: Exposure to automation, Dev Ops, Java, Python, and REST APIs. Education: Any undergraduate or postgraduate degree; any branch considered.",mapsemailinfo@snssquare.com,https://in.linkedin.com/company/snssquare,SNS Square,http://www.snssquare.com/images/square_logo_black.png,IT Services and IT Consulting,2022,Partnership,http://www.snssquare.com,"Bengaluru, KN","At SNS Square, we solve both sides of the equation:
+𝗧𝗵𝗲 𝗗𝗮𝘁𝗮 𝗙𝗼𝘂𝗻𝗱𝗮𝘁𝗶𝗼𝗻 - engineered for scale, governance, performance, and compliance
+𝗧𝗵𝗲 𝗜𝗻𝘁𝗲𝗹𝗹𝗶𝗴𝗲𝗻𝗰𝗲 𝗟𝗮𝘆𝗲𝗿 - Agentic AI systems that reason, decide, act, and continuously adapt
+From cloud-native data platforms to self-operating AI systems, we help enterprises turn complexity into sustained competitive advantage.
+
+𝗪𝗵𝗮𝘁 𝗪𝗲 𝗕𝘂𝗶𝗹𝗱
+
+𝗗𝗮𝘁𝗮 & 𝗖𝗹𝗼𝘂𝗱 𝗙𝗼𝘂𝗻𝗱𝗮𝘁𝗶𝗼𝗻𝘀
+Enterprise data engineering & analytics platforms
+
+Cloud infrastructure design, deployment & optimisation (AWS | Azure | GCP)
+
+Modern data stacks (Snowflake | Databricks | Salesforce | ServiceNow)
+
+Real-time data pipelines with governance and compliance by design
+
+𝗔𝗴𝗲𝗻𝘁𝗶𝗰 𝗔𝗜 𝗦𝘆𝘀𝘁𝗲𝗺𝘀
+Foundational AI agents that automate core enterprise workflows
+
+Industry-specific agentic solutions across 10+ sectors
+
+Custom-built autonomous agents tailored to the business context
+
+AI-native Global Capability Centres (Build–Operate–Transfer)
+
+𝗧𝗵𝗲 𝗖𝗵𝗮𝗹𝗹𝗲𝗻𝗴𝗲𝘀 𝗪𝗲 𝗦𝗼𝗹𝘃𝗲
+Fragmented data ecosystems are blocking AI readiness
+
+Cloud environments that underperform or overspend
+
+AI models stuck at proof-of-concept
+
+Manual workflows that need intelligence, not just automation
+
+𝗢𝘂𝗿 𝗠𝗶𝘀𝘀𝗶𝗼𝗻
+𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿 𝘁𝗵𝗲 𝗳𝗼𝘂𝗻𝗱𝗮𝘁𝗶𝗼𝗻. 𝗗𝗲𝗽𝗹𝗼𝘆 𝘁𝗵𝗲 𝗶𝗻𝘁𝗲𝗹𝗹𝗶𝗴𝗲𝗻𝗰𝗲.
+We build end-to-end data and AI architectures, from governed data platforms to autonomous agents, that transform insights into executable decisions.
+
+𝗢𝘂𝗿 𝗩𝗶𝘀𝗶𝗼𝗻
+Redesigning Business Towards Excellence
+
+Contact: info@snssquare.com
+Phone: +91 9009317417",https://in.linkedin.com/jobs/view/technical-program-manager-tpm-107646-at-sns-square-4501121417,2027-03-21,
 Azure Devops Engineer,Full-time,,3 - 5 Years,"Coimbatore, Tamil Nadu, India",Software Development,2026-12-21,2027-03-21,"Position Overview: We are looking for an experienced Dev Ops Engineer with strong expertise in Azure, Terraform, and CI/CD platforms. The ideal candidate should have foundational Data Engineering knowledge, hands-on experience across cloud platforms, and the ability to independently manage end-to-end projects while collaborating with clients and leadership. Flexibility to work partially in EST time zones is required. Shyft Labs is a growing data product company that was founded in early 2020 and works primarily with Fortune 500 companies. We deliver digital solutions built to help accelerate the growth of businesses in various industries, by focusing on creating value through innovation. Job Responsibilities: Designing Dev Ops Strategy: Plan source control workflows, branching models, environment provisioning, and release management strategies Hybrid CI/CD Pipeline Management: Build, maintain, and optimize multi-stage pipelines using both Git Hub Actions (Workflows, Runners, Secrets) and Azure Pipelines to automate deployments Infrastructure as Code (Ia C): Automate cloud infrastructure provisioning using Terraform (Modules, State Management, and Remote Backends) integrated directly into Git Hub workflows Databricks Platform Automation: Automate the deployment and configuration of Azure Databricks workspaces, including clusters, pools, and storage mounts via the Databricks Terraform Provider Data Pipeline Orchestration (Data Ops): Build CI/CD pipelines in Git Hub Actions or Azure Dev Ops for Databricks workflows, automating the deployment of notebooks, Delta Live Tables, and jobs across Dev, Test, and Prod environments. Cloud & Container Orchestration: Manage Azure services, including Azure Kubernetes Service (AKS), Azure Container Registry (ACR), and serverlessfunctions. Source Control & Governance: Administer Git repositories via Git Hub Enterprise and Azure Repos, enforcing branch protection rules, code owners, and pull request workflows. Security & Dev Sec Ops Implementation: Integrate automated security scans(like Git Hub Advanced Security, Dependabot, and Secret Scanning), Azure Policy, and Databricks Secret Scopes into deployment pipelines. Monitoring & Feedback Loops: Set up full-stack observability, logging, andtelemetry using Azure Monitor and Databricks diagnostic logs to track systemperformance. Agile & Team Collaboration: Work closely with data engineers, developers, and QA testers, utilizing Git Hub Projects or Azure Boards to track sprints and release milestones Preference for an individual contributor (IC) who has independently handled projects end to end, from infrastructure setup to engineering and potentially reporting. Basic Qualifications: Minimum 5 years of experience, preferably with a foundational Data Engineering background. Dev Ops & CI/CD Platforms: Git Hub (Actions, Advanced Security, Enterprise Features) and Azure Dev Ops. Infrastructure as Code: Advanced Terraform (Modules, State Management, Workspace Provisioning). Data & Analytics Platform: Azure Databricks (CLI, REST API, Workspace Management, Unity Catalog). Cloud Platforms: Microsoft Azure (Compute, Networking, IAM, Azure Key Vault). Scripting & Automation: Power Shell, Bash, or Python. Strong Dev Ops engineer who is comfortable working across all three major cloud providers (AWS, Azure, and GCP), with a preference for Azure. Strong hands-on expertise in Terraform is essential. Must be comfortable collaborating frequently with clients and leadership. Excellent communication and presentation skills are important, with the confidence to interact with stakeholders and present ideas without hesitation. Should be flexible to work partially in EST time zones. We are proud to offer a competitive salary alongside a strong insurance package. We pride ourselves on the growth of our employees, offering extensive learning and development resources.",https://shyftlabs.io,https://ca.linkedin.com/company/shyftlabsio,ShyftLabs,https://shyftlabs.io/brand/logo.svg,Software Development,2018,Privately Held,https://shyftlabs.io,"Toronto, Ontario","AI systems for how organizations actually operate.
 
 Our intelligent solutions power real-time decisions across the enterprises and institutions that modern economies depend on.
@@ -5314,13 +5357,3 @@ With a clear vision to scale further, we go beyond ongoing services to deliver 3
 
 Keep in touch and reach out to us at bd@harisand.co or 8075040330 for any queries.
 Phone: +91 80750 40330",https://in.linkedin.com/jobs/view/sr-video-editor-at-haris-co-4502054869,2027-03-19,
-Head of Tendering,Full-time,Master's Degree,No Experience Required,"Bhopal, Madhya Pradesh, India",Events Services,2026-12-16,2027-03-19,"Job Description – Head of Tendering Company: Beatit Entertainment Department: Tendering Location: Bhopal Experience: 8–10 Years About Beatit Entertainment Established in 2012, Beatit Entertainment is an event and sports marketing and operations management agency specialising in music concerts, sporting leagues, corporate events, artist management, and promotions. Job Overview We are looking for an experienced Head of Tenderingto lead and manage the company's end-to-end tendering and bidding operations, ensuring timely submissions, compliance, and successful business acquisition. Key Responsibilities Lead and manage the complete tendering and bidding process. Identify government, PSU, corporate, and event-related tender opportunities. Review tender documents, eligibility criteria, technical specifications, and BOQs. Prepare and review technical and financial bids. Handle costing, pricing, EMD, PBG, and compliance documentation. Coordinate with operations, production, accounts, and business development teams. Ensure accurate and timely submission of tenders. Manage pre-bid meetings, client queries, and tender follow-ups. Maintain records of submitted, ongoing, and awarded tenders. Lead and supervise the tendering team. Develop strategies to improve tender success rates. Required Qualifications & Experience Graduate/Postgraduate in a relevant field. 8–12 years of experience in tendering, bidding, and proposal management. Strong knowledge of Ge M, CPPP, and e-procurement portals. Experience handling government, PSU, and corporate tenders. Good understanding of BOQs, costing, budgeting, and commercial negotiations. Excellent leadership, communication, and coordination skills. Proficiency in MS Excel, Word, and Power Point. Preferred Candidate Profile Experience in event management, sports, entertainment, infrastructure, or production. Ability to independently manage multiple high-value tenders. Proven track record in successful tender acquisition. Interested candidates can share their updated CV at: hr@beatitentertainment. in.",usinfo@beatitentertainment.com,https://in.linkedin.com/company/beatit-entertainment,Beatit Entertainment,http://www.beatitentertainment.com/_next/image?url=https%3A%2F%2Fadmin.beatitentertainment.com%2Fuploads%2Fbeatit_logo_683fbfb42b.png&w=256&q=75,Events Services,2011,Self-Owned,http://www.beatitentertainment.com/,"New Delhi, Delhi","Beatit Entertainment was established in the year 2012, in a short span of 15 years, Beatit Entertainment achieved heights with an objective of Client satisfaction and successful planning, organizing and successful execution of events. 
-
-We are one of the emerging agencies with all event & sports related marketing & operation management. Our company has delivered various successful projects in sports and entertainment industry and delivered quality services . We expertise in event such as Music Concerts, Sporting Leagues & Corporate Events.
-
-The company believes that an event may be forgotten, but an experience will last a lifetime. Our Solutions cut through the line by reaching one to one through brand activation , One to many through events & retail branding .
-
-We have set benchmarks in the field of Artist Management & Artist Promotions with quality talent , professionalism & commitment to independent Artist.
-Phone: +91 92170 90059",https://in.linkedin.com/jobs/view/head-of-tendering-at-beatit-entertainment-4502510004,2027-03-19,"₹300,000.00
- -
- ₹600,000.00"
