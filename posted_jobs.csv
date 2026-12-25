@@ -1,4 +1,12 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Purchase Manager,Full-time,,No Experience Required,Greater Kolkata Area,Food and Beverage Services,2026-08-05,2027-03-25,"We are hiring a Purchase Managerresponsible for managing procurement activities related toengineering spares, maintenance materials, chemicals, and other plant-related requirements. The role will involve vendor development, sourcing, negotiation, cost optimisation, purchase planning, inventory coordination, and ensuring timely availability of materials to support uninterrupted plant operations. Qualifications Strong negotiation skills 8 - 10 years' of purchasing experience Strong written and verbal communication skills.",helpline@diamondbev.in,https://in.linkedin.com/company/diamond-beverages-p-limited,Diamond Beverages (P) Limited,https://dbplko.com/wp-content/uploads/2020/01/logo.png,Food and Beverage Services,,Privately Held,http://www.dbplko.com,"Kolkata, West Bengal","Founded in 1993, Diamond Beverages (P) Limited (DBPL) is one of the leading bottling partners of The Coca-Cola Company in Kolkata. Over the years, we have built an indomitable presence in the market, earning the trust of thousands of retailers and distributors across the region.
+
+We specialize in every aspect of the beverage bottling value chain—manufacturing, packaging, and distribution—ensuring world-class quality and seamless service. Backed by a large and dedicated team, along with state-of-the-art infrastructure, we consistently deliver on our promise to meet customer needs and maintain a reliable supply of beverages to the communities we serve.
+
+Our diverse portfolio includes a wide range of soft drinks, juices, packaged water, and other hydration solutions, catering to varied consumer preferences and ensuring refreshment for every occasion.
+Phone: 088. 033 2420 530",https://in.linkedin.com/jobs/view/purchase-manager-at-diamond-beverages-p-limited-4506145399,2027-03-25,"₹500,000.00
+ -
+ ₹1,200,000.00"
 Business Immigration Analyst,Full-time,,,"Kochi, Kerala, India",Law Practice,2026-12-24,2027-03-25,"Job Description All offers and/or employment contracts are contingent upon the successful completion of the Firm’s pre-employment screening process. This process may include verifying the candidate’s identity, confirming legal authorization to work in the offered position’s location, and conducting a comprehensive background check, where permitted by local regulations. We use limited AI‑assisted tools for administrative screening purposes only - never for decision‑making. All hiring decisions are made by people. Applicants may have rights to information and explanations regarding the use of such tools, or request human review, as required by applicable regional laws.",smuquit@fragomen.com,https://www.linkedin.com/company/fragomen-del-rey-bernsen-loewy,Fragomen,https://www.fragomen.com/cached/40205/images/fragomen-logo-black.png,Law Practice,1951,Privately Held,http://www.fragomen.com,"New York, NY","Fragomen is the leading global immigration services firm worldwide. The firm has over 6,000 professionals in 75 offices across the Americas, EMEA and Asia Pacific. Ranked on both the Am Law 100 and Am Law Global 100, Fragomen delivers services in over 170 countries. 
 
 Fragomen helps corporations and individuals navigate the complexities of global mobility and provides end-to-end support across the immigration lifecycle, from strategic planning and policy design to compliance, government investigations, litigation and more. The firm combines legal acumen and advanced digital capabilities to simplify global mobility and deliver smarter, faster and more adaptive solutions via a suite of technology brands—including Nomadic, its business travel platform that enables real-time compliance, WorkRight, its multi-jurisdictional employment verification software and Simple Citizen, a digital solution designed to streamline the pathway to citizenship. 
@@ -7029,66 +7037,3 @@ BE, BTech, BCA, BSc (IT) MCA, MBA (IT) and MSc(IT)
 Experience:
 5 - 7 Years Work experience",https://jobs.smartrecruiters.com/BoschGroup/744000168044668-technical-operations-service-reliability-engineer?oga=true,,Bosch Group,,Computer Software,,,,,"Bosch Global Software Technologies Private Limited
 is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it’s the largest software development center of Bosch, outside Germany, indicating that it is the Technology Powerhouse of Bosch in India with a global footprint and presence in the US, Europe and the Asia Pacific region.",https://jobs.smartrecruiters.com/BoschGroup/744000168044668-technical-operations-service-reliability-engineer,,
-Senior Thermal Simulation Engineer,Full-time,"Educational qualification: B.E/B.Tech
-Experience : 5+ years
-Mandatory/requires Skills :
-· Minimum 5 years of relevant professional experience in automotive engineering, thermal simulation or related thermal-fluid system development.
-· Substantial hands-on GT-SUITE experience building, calibrating and validating system-level 1D thermal-fluid models.
-· Working familiarity with GEM3D or equivalent CAD-to-1D geometry preprocessing.
-· Strong fundamentals in heat transfer, fluid mechanics, pressure losses, heat exchanger behavior, pump/fan characteristics and HVAC principles.
-· Experience with vehicle cooling, underhood thermal systems, HVAC or related automotive thermal applications, including component maps and realistic operating conditions.
-· Demonstrated test correlation, measured-data processing, discrepancy investigation and model limitation assessment.
-· Degree in Mechanical, Thermal, Automotive Engineering or a related engineering discipline.
-Preferred Skills :
-Preferred Skills
-· Dymola/Modelica for chiller, HVAC or refrigeration system modeling.
-· MATLAB/Simulink and Functional Mock-up Unit (FMU) exchange or co-simulation.
-· Python or VBA for data processing, batch studies, reporting and regression checks.
-· SysML, Enterprise Architect or DOORS for requirements and validation traceability.
-· Commercial vehicle thermal management and battery cooling experience; a relevant master’s degree is advantageous.
-Expected Deliverables
-· Model package: Versioned GT-SUITE models, input data, boundary conditions, assumptions and run instructions.
-· Validation report: Test-to-model plots, deviations against agreed criteria, unresolved gaps and limits of use.
-· Design study summary: Comparison of alternatives, key sensitivities, recommended next steps and additional test needs.",Associate,"bangalore, , India",Engineering,2026-12-20,,"Roles & Responsibilities :
-1. Thermal system modeling
-· Develop and maintain GT-SUITE models of cooling circuits, coolant distribution, heat exchangers, pumps, valves and air-side networks.
-· Use GEM3D or equivalent preprocessing to simplify 3D CAD fluid passages into 1D components; document geometry assumptions, component data and boundary conditions.
-· Select suitable model fidelity and configure representative steady-state and transient operating cases.
-2. Calibration, validation and test correlation
-· Collaborate with test engineers to define operating points, instrumentation, measurements and acceptance criteria.
-· Check test-data quality, align signals and operating conditions, and retain independent validation cases where data permits.
-· Compare predicted and measured temperatures, flow rates and pressure drops; investigate input, component-map, assumption and instrumentation issues before tuning parameters.
-· Document deviations, unresolved discrepancies, uncertainty and the validated operating range.
-3. Thermal performance and design evaluation
-· Assess ambient conditions, vehicle loads and operating modes through steady-state and transient studies.
-· Quantify the effects of radiator, oil-cooler and filter restrictions, coolant flow distribution and heat exchanger performance.
-· Evaluate battery cooling and cabin HVAC/refrigeration scenarios where relevant; conduct sensitivity studies and compare alternatives.
-· Identify thermal risks and recommend practical design changes or additional tests.
-4. Technical ownership and model governance
-· Lead assigned simulation work from problem definition through validation, design review and delivery.
-· Present assumptions, trade-offs, model limitations and evidence-based recommendations to cross-functional stakeholders.
-· Maintain versioned models, inputs, run configurations, test references and change records; use baseline regression checks before sharing updates.
-Provide technical guidance and peer review support to junior engineers as needed
-
-Educational qualification: B.E/B.Tech
-Experience : 5+ years
-Mandatory/requires Skills :
-· Minimum 5 years of relevant professional experience in automotive engineering, thermal simulation or related thermal-fluid system development.
-· Substantial hands-on GT-SUITE experience building, calibrating and validating system-level 1D thermal-fluid models.
-· Working familiarity with GEM3D or equivalent CAD-to-1D geometry preprocessing.
-· Strong fundamentals in heat transfer, fluid mechanics, pressure losses, heat exchanger behavior, pump/fan characteristics and HVAC principles.
-· Experience with vehicle cooling, underhood thermal systems, HVAC or related automotive thermal applications, including component maps and realistic operating conditions.
-· Demonstrated test correlation, measured-data processing, discrepancy investigation and model limitation assessment.
-· Degree in Mechanical, Thermal, Automotive Engineering or a related engineering discipline.
-Preferred Skills :
-Preferred Skills
-· Dymola/Modelica for chiller, HVAC or refrigeration system modeling.
-· MATLAB/Simulink and Functional Mock-up Unit (FMU) exchange or co-simulation.
-· Python or VBA for data processing, batch studies, reporting and regression checks.
-· SysML, Enterprise Architect or DOORS for requirements and validation traceability.
-· Commercial vehicle thermal management and battery cooling experience; a relevant master’s degree is advantageous.
-Expected Deliverables
-· Model package: Versioned GT-SUITE models, input data, boundary conditions, assumptions and run instructions.
-· Validation report: Test-to-model plots, deviations against agreed criteria, unresolved gaps and limits of use.
-· Design study summary: Comparison of alternatives, key sensitivities, recommended next steps and additional test needs.",https://jobs.smartrecruiters.com/BoschGroup/744000168044698-senior-thermal-simulation-engineer?oga=true,,Bosch Group,,Computer Software,,,,,"Bosch Global Software Technologies Private Limited
-is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it’s the largest software development center of Bosch, outside Germany, indicating that it is the Technology Powerhouse of Bosch in India with a global footprint and presence in the US, Europe and the Asia Pacific region.",https://jobs.smartrecruiters.com/BoschGroup/744000168044698-senior-thermal-simulation-engineer,,
